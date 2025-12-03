@@ -1,0 +1,16 @@
+{
+  "name": "intelligence-reports-manager---03-12-2025",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "dependencies": {
+    "nanoid": "^5.1.6"
+  }
+}
